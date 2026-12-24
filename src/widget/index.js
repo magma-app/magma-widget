@@ -1,65 +1,65 @@
 (function() {
             'use strict';
-            function magma_0x56a744() {
-  const magma_0x07e542 = ["anonymous", "createElement", "rel", "4ZXZmsh", "use-credentials", "same-origin", "omit", "31839DBtulG", "href", "195562zvYFuD", "link", "1748341FuvDbd", "relList", "referrerPolicy", "childList", "observe", "20JbWtiD", "credentials", "7276tvXaGd", "type", "addedNodes", "modulepreload", 'link[rel="modulepreload"]', "include", "supports", "534941rpXwsh", "56YJpyIl", "354357apXTgS", "querySelectorAll", "integrity", "90ZkDSoP", "7071552TWNQeq", "LINK", "crossOrigin", "6IDgkzE", "tagName"];
-  magma_0x56a744 = function() {
-    return magma_0x07e542;
-  };
-  return magma_0x56a744();
+            function magma_0x1f222a(magma_0xf09b302, magma_0x62a2f9) {
+  const magma_0x4d8dee = magma_0x8bf3b6();
+  return magma_0x1f222a = function(magma_0x4580a3, magma_0x45cd63) {
+    magma_0x4580a3 = magma_0x4580a3 - 406;
+    let magma_0xcc888e = magma_0x4d8dee[magma_0x4580a3];
+    return magma_0xcc888e;
+  }, magma_0x1f222a(magma_0xf09b302, magma_0x62a2f9);
 }
-function magma_0xd7e844(magma_0x23aff12, magma_0x7c31d6) {
-  const magma_0xfc1f2f = magma_0x56a744();
-  return magma_0xd7e844 = function(magma_0x666325, magma_0x676a6c) {
-    magma_0x666325 = magma_0x666325 - 266;
-    let magma_0x75c7b5 = magma_0xfc1f2f[magma_0x666325];
-    return magma_0x75c7b5;
-  }, magma_0xd7e844(magma_0x23aff12, magma_0x7c31d6);
-}
-(function(magma_0x552d11, magma_0x8b010f) {
-  const magma_0xfe5ea7 = magma_0xd7e844, magma_0x27bc05 = magma_0x552d11();
+(function(magma_0xb834a7, magma_0x94a5b6) {
+  const magma_0xbb9299 = magma_0x1f222a, magma_0x045fdf = magma_0xb834a7();
   while (!![]) {
     try {
-      const magma_0xa59477 = parseInt(magma_0xfe5ea7(269)) / 1 + parseInt(magma_0xfe5ea7(299)) / 2 * (parseInt(magma_0xfe5ea7(267)) / 3) + parseInt(magma_0xfe5ea7(278)) / 4 * (-parseInt(magma_0xfe5ea7(290)) / 5) + -parseInt(magma_0xfe5ea7(294)) / 6 * (parseInt(magma_0xfe5ea7(271)) / 7) + parseInt(magma_0xfe5ea7(286)) / 8 * (-parseInt(magma_0xfe5ea7(287)) / 9) + -parseInt(magma_0xfe5ea7(276)) / 10 * (parseInt(magma_0xfe5ea7(285)) / 11) + parseInt(magma_0xfe5ea7(291)) / 12;
-      if (magma_0xa59477 === magma_0x8b010f) break;
-      else magma_0x27bc05["push"](magma_0x27bc05["shift"]());
-    } catch (magma_0xc1b5a9) {
-      magma_0x27bc05["push"](magma_0x27bc05["shift"]());
+      const magma_0xfc5dbe = -parseInt(magma_0xbb9299(426)) / 1 * (-parseInt(magma_0xbb9299(407)) / 2) + parseInt(magma_0xbb9299(411)) / 3 + parseInt(magma_0xbb9299(419)) / 4 * (parseInt(magma_0xbb9299(423)) / 5) + -parseInt(magma_0xbb9299(433)) / 6 * (-parseInt(magma_0xbb9299(416)) / 7) + -parseInt(magma_0xbb9299(412)) / 8 + -parseInt(magma_0xbb9299(413)) / 9 + -parseInt(magma_0xbb9299(431)) / 10;
+      if (magma_0xfc5dbe === magma_0x94a5b6) break;
+      else magma_0x045fdf["push"](magma_0x045fdf["shift"]());
+    } catch (magma_0x6483b6) {
+      magma_0x045fdf["push"](magma_0x045fdf["shift"]());
     }
   }
-})(magma_0x56a744, 150706), (function magma_0x23aff1() {
-  const magma_0x7fd677 = magma_0xd7e844, magma_0x7c31d6 = document[magma_0x7fd677(297)](magma_0x7fd677(270))[magma_0x7fd677(272)];
-  if (magma_0x7c31d6 && magma_0x7c31d6[magma_0x7fd677(284)] && magma_0x7c31d6[magma_0x7fd677(284)](magma_0x7fd677(281))) return;
-  for (const magma_0x676a6c of document[magma_0x7fd677(288)](magma_0x7fd677(282))) {
-    magma_0x666325(magma_0x676a6c);
+})(magma_0x8bf3b6, 244229), (function magma_0xf09b30() {
+  const magma_0x306d1c = magma_0x1f222a, magma_0x62a2f9 = document[magma_0x306d1c(406)](magma_0x306d1c(421))["relList"];
+  if (magma_0x62a2f9 && magma_0x62a2f9[magma_0x306d1c(410)] && magma_0x62a2f9[magma_0x306d1c(410)]("modulepreload")) return;
+  for (const magma_0x45cd63 of document["querySelectorAll"](magma_0x306d1c(414))) {
+    magma_0x4580a3(magma_0x45cd63);
   }
-  new MutationObserver((magma_0x75c7b5) => {
-    const magma_0x19008e = magma_0x7fd677;
-    for (const magma_0xe14ec3 of magma_0x75c7b5) {
-      if (magma_0xe14ec3[magma_0x19008e(279)] !== magma_0x19008e(274)) continue;
-      for (const magma_0xb4a3c8 of magma_0xe14ec3[magma_0x19008e(280)]) {
-        if (magma_0xb4a3c8[magma_0x19008e(295)] === magma_0x19008e(292) && magma_0xb4a3c8[magma_0x19008e(298)] === magma_0x19008e(281)) magma_0x666325(magma_0xb4a3c8);
+  new MutationObserver((magma_0xcc888e) => {
+    const magma_0x0d7ef7 = magma_0x306d1c;
+    for (const magma_0xc27f3c of magma_0xcc888e) {
+      if (magma_0xc27f3c[magma_0x0d7ef7(429)] !== magma_0x0d7ef7(415)) continue;
+      for (const magma_0x91038b of magma_0xc27f3c["addedNodes"]) {
+        if (magma_0x91038b[magma_0x0d7ef7(409)] === "LINK" && magma_0x91038b[magma_0x0d7ef7(430)] === magma_0x0d7ef7(427)) magma_0x4580a3(magma_0x91038b);
       }
     }
-  })[magma_0x7fd677(275)](document, { "childList": !![], "subtree": !![] });
-  function magma_0xfc1f2f(magma_0x186341) {
-    const magma_0x137636 = magma_0x7fd677, magma_0x49e63b = {};
-    if (magma_0x186341[magma_0x137636(289)]) magma_0x49e63b[magma_0x137636(289)] = magma_0x186341["integrity"];
-    if (magma_0x186341["referrerPolicy"]) magma_0x49e63b[magma_0x137636(273)] = magma_0x186341[magma_0x137636(273)];
-    if (magma_0x186341["crossOrigin"] === magma_0x137636(300)) magma_0x49e63b[magma_0x137636(277)] = magma_0x137636(283);
+  })[magma_0x306d1c(422)](document, { "childList": !![], "subtree": !![] });
+  function magma_0x4d8dee(magma_0x67ebb2) {
+    const magma_0x1f74f4 = magma_0x306d1c, magma_0xb23295 = {};
+    if (magma_0x67ebb2[magma_0x1f74f4(434)]) magma_0xb23295["integrity"] = magma_0x67ebb2["integrity"];
+    if (magma_0x67ebb2["referrerPolicy"]) magma_0xb23295[magma_0x1f74f4(418)] = magma_0x67ebb2[magma_0x1f74f4(418)];
+    if (magma_0x67ebb2[magma_0x1f74f4(408)] === magma_0x1f74f4(420)) magma_0xb23295[magma_0x1f74f4(417)] = magma_0x1f74f4(424);
     else {
-      if (magma_0x186341[magma_0x137636(293)] === magma_0x137636(296)) magma_0x49e63b[magma_0x137636(277)] = magma_0x137636(266);
-      else magma_0x49e63b[magma_0x137636(277)] = magma_0x137636(301);
+      if (magma_0x67ebb2[magma_0x1f74f4(408)] === magma_0x1f74f4(432)) magma_0xb23295[magma_0x1f74f4(417)] = "omit";
+      else magma_0xb23295[magma_0x1f74f4(417)] = magma_0x1f74f4(428);
     }
-    return magma_0x49e63b;
+    return magma_0xb23295;
   }
-  function magma_0x666325(magma_0x48b692) {
-    const magma_0xdc97ef = magma_0x7fd677;
-    if (magma_0x48b692["ep"]) return;
-    magma_0x48b692["ep"] = !![];
-    const magma_0x1749d6 = magma_0xfc1f2f(magma_0x48b692);
-    fetch(magma_0x48b692[magma_0xdc97ef(268)], magma_0x1749d6);
+  function magma_0x4580a3(magma_0x627466) {
+    const magma_0x79c2ef = magma_0x306d1c;
+    if (magma_0x627466["ep"]) return;
+    magma_0x627466["ep"] = !![];
+    const magma_0xed734e = magma_0x4d8dee(magma_0x627466);
+    fetch(magma_0x627466[magma_0x79c2ef(425)], magma_0xed734e);
   }
 })();
+function magma_0x8bf3b6() {
+  const magma_0x608833 = ["1783wANoxx", "modulepreload", "same-origin", "type", "rel", "748960kVbFvs", "anonymous", "1686BAWQsi", "integrity", "createElement", "398vBiJad", "crossOrigin", "tagName", "supports", "390258FoxYom", "3897360wnPABH", "1919781rHgnko", 'link[rel="modulepreload"]', "childList", "11900TGDVxo", "credentials", "referrerPolicy", "28KuItik", "use-credentials", "link", "observe", "40715cccASP", "include", "href"];
+  magma_0x8bf3b6 = function() {
+    return magma_0x608833;
+  };
+  return magma_0x8bf3b6();
+}
 /**
 * @vue/shared v3.5.21
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
@@ -7729,6 +7729,24 @@ const encodeTracking = (tracking) => {
     return "";
   }
 };
+const prefix = "magma:disabled:";
+const ttl = 5 * 60 * 1e3;
+function canRequestWidget(key, scope, integration) {
+  if (typeof scope !== "string" || !scope.trim() || integration == null || !String(integration).trim()) return false;
+  try {
+    const until = sessionStorage.getItem(prefix + key);
+    if (until && Number(until) > Date.now()) return false;
+    if (until) sessionStorage.removeItem(prefix + key);
+  } catch {
+  }
+  return true;
+}
+function rememberDisabled(key) {
+  try {
+    sessionStorage.setItem(prefix + key, String(Date.now() + ttl));
+  } catch {
+  }
+}
 function useDefaultImage() {
   const defaultImageUrl = "https://magma-assets.s3.eu-west-3.amazonaws.com/camille.webp";
   const setDefaultImage = (e) => {
@@ -9332,6 +9350,8 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
       }
     };
     const fetchData = async (uuid, type, integrationUuid = "") => {
+      const key = [type, uuid, integrationUuid].join(":");
+      if (!canRequestWidget(key, uuid, integrationUuid)) return null;
       let event = {
         integrationUuid,
         event: "load",
@@ -9346,8 +9366,15 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
             }
           }
         );
+        if (response.status === 410) {
+          rememberDisabled(key);
+          return null;
+        }
         const data = await response.json();
-        if (response.status === 410 || data.disabled === true) return null;
+        if (data.disabled === true) {
+          rememberDisabled(key);
+          return null;
+        }
         if (data.error) {
           throw new Error(data.error);
         }
@@ -9488,4 +9515,4 @@ app.use(pinia);
 app.use(F);
 app.mount(mainAppContainer);
 
-          })();/* Version: v4.0.32 */
+          })();/* Version: v4.0.33 */
